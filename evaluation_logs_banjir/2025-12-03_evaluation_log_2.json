@@ -1,0 +1,17 @@
+{
+    "tes_final_akurasiku": {
+        "accuracy_percent": 100.0,
+        "total_users": 500,
+        "safe_choices": 500,
+        "details": [
+            {
+                "user_coord": [
+                    -7.264885040246221,
+                    112.80398587246326
+                ],
+                "chosen_evac": [
+                    -7.278,
+                    112.744
+                ],
+                "distance_km": 9.992299999999998,
+                "is_flooded": 

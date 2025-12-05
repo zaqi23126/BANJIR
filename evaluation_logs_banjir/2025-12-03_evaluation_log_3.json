@@ -1,0 +1,659 @@
+{
+    "tes_final_akurasiku": {
+        "accuracy_percent": 100.0,
+        "total_users": 50,
+        "safe_choices": 50,
+        "details": [
+            {
+                "user_coord": [
+                    -7.309250662499277,
+                    112.76276290941013
+                ],
+                "chosen_evac": [
+                    -7.285,
+                    112.746
+                ],
+                "distance_km": 4.4615,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.335557001644599,
+                    112.82075559193746
+                ],
+                "chosen_evac": [
+                    -7.285,
+                    112.746
+                ],
+                "distance_km": 13.652,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.292243038005199,
+                    112.81421529863357
+                ],
+                "chosen_evac": [
+                    -7.278,
+                    112.744
+                ],
+                "distance_km": 8.9775,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.237728707539233,
+                    112.64413255176194
+                ],
+                "chosen_evac": [
+                    -7.264,
+                    112.725
+                ],
+                "distance_km": 12.8992,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.338808798017312,
+                    112.81271999067518
+                ],
+                "chosen_evac": [
+                    -7.285,
+                    112.746
+                ],
+                "distance_km": 14.0085,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.190889940717004,
+                    112.71316727076645
+                ],
+                "chosen_evac": [
+                    -7.238,
+                    112.722
+                ],
+                "distance_km": 7.2368999999999994,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.298306354734202,
+                    112.75315197735374
+                ],
+                "chosen_evac": [
+                    -7.285,
+                    112.746
+                ],
+                "distance_km": 2.6723000000000003,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.290171065731363,
+                    112.83506794855538
+                ],
+                "chosen_evac": [
+                    -7.278,
+                    112.744
+                ],
+                "distance_km": 10.4356,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.348262010186861,
+                    112.78309192992204
+                ],
+                "chosen_evac": [
+                    -7.285,
+                    112.746
+                ],
+                "distance_km": 10.8057,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.225828243338599,
+                    112.66656617319639
+                ],
+                "chosen_evac": [
+                    -7.238,
+                    112.722
+                ],
+                "distance_km": 7.0207,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.202184266873845,
+                    112.79809235224604
+                ],
+                "chosen_evac": [
+                    -7.246,
+                    112.732
+                ],
+                "distance_km": 9.991200000000001,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.242904135804561,
+                    112.74065838038693
+                ],
+                "chosen_evac": [
+                    -7.246,
+                    112.732
+                ],
+                "distance_km": 2.2665,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.258239177658338,
+                    112.74756845872987
+                ],
+                "chosen_evac": [
+                    -7.258,
+                    112.743
+                ],
+                "distance_km": 1.0082,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.237553781390178,
+                    112.73090502538771
+                ],
+                "chosen_evac": [
+                    -7.24,
+                    112.731
+                ],
+                "distance_km": 0.42819999999999997,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.180146642039313,
+                    112.77617299124296
+                ],
+                "chosen_evac": [
+                    -7.246,
+                    112.732
+                ],
+                "distance_km": 17.5757,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.306989510727842,
+                    112.78342713595829
+                ],
+                "chosen_evac": [
+                    -7.285,
+                    112.746
+                ],
+                "distance_km": 7.318,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.172560412841376,
+                    112.72090733319129
+                ],
+                "chosen_evac": [
+                    -7.246,
+                    112.732
+                ],
+                "distance_km": 26.5335,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.306410066981101,
+                    112.6411064745447
+                ],
+                "chosen_evac": [
+                    -7.305,
+                    112.722
+                ],
+                "distance_km": 10.0435,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.24523543319475,
+                    112.63314111299131
+                ],
+                "chosen_evac": [
+                    -7.264,
+                    112.725
+                ],
+                "distance_km": 11.5317,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.31672857817017,
+                    112.8377169238995
+                ],
+                "chosen_evac": [
+                    -7.285,
+                    112.746
+                ],
+                "distance_km": 12.834299999999999,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.284921220014178,
+                    112.63514211785896
+                ],
+                "chosen_evac": [
+                    -7.294,
+                    112.729
+                ],
+                "distance_km": 11.908,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.227984028006573,
+                    112.75636925639061
+                ],
+                "chosen_evac": [
+                    -7.238,
+                    112.722
+                ],
+                "distance_km": 6.3785,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.161991124251114,
+                    112.73141894956379
+                ],
+                "chosen_evac": [
+                    -7.246,
+                    112.732
+                ],
+                "distance_km": 24.3744,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.25653989192572,
+                    112.68712950379923
+                ],
+                "chosen_evac": [
+                    -7.264,
+                    112.725
+                ],
+                "distance_km": 6.875,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.295788190388175,
+                    112.80133236686555
+                ],
+                "chosen_evac": [
+                    -7.278,
+                    112.744
+                ],
+                "distance_km": 8.1301,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.190320929161885,
+                    112.84627138534579
+                ],
+                "chosen_evac": [
+                    -7.246,
+                    112.732
+                ],
+                "distance_km": 22.8074,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.215761742573529,
+                    112.75580951346944
+                ],
+                "chosen_evac": [
+                    -7.238,
+                    112.722
+                ],
+                "distance_km": 6.6677,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.275294098080768,
+                    112.65694186121253
+                ],
+                "chosen_evac": [
+                    -7.294,
+                    112.729
+                ],
+                "distance_km": 10.0556,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.280484261792082,
+                    112.69110390604072
+                ],
+                "chosen_evac": [
+                    -7.294,
+                    112.729
+                ],
+                "distance_km": 4.9498999999999995,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.316761177063656,
+                    112.77605572156817
+                ],
+                "chosen_evac": [
+                    -7.285,
+                    112.746
+                ],
+                "distance_km": 6.3581,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.3156418053846854,
+                    112.80231082206085
+                ],
+                "chosen_evac": [
+                    -7.285,
+                    112.746
+                ],
+                "distance_km": 10.727799999999998,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.173012620187653,
+                    112.77011282196827
+                ],
+                "chosen_evac": [
+                    -7.246,
+                    112.732
+                ],
+                "distance_km": 16.8278,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.293446271470585,
+                    112.84406775149304
+                ],
+                "chosen_evac": [
+                    -7.285,
+                    112.746
+                ],
+                "distance_km": 12.8057,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.3061579142944915,
+                    112.80680691609231
+                ],
+                "chosen_evac": [
+                    -7.285,
+                    112.746
+                ],
+                "distance_km": 11.091899999999999,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.265651282070259,
+                    112.82854712078093
+                ],
+                "chosen_evac": [
+                    -7.278,
+                    112.744
+                ],
+                "distance_km": 9.5716,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.324439814557153,
+                    112.83341837925482
+                ],
+                "chosen_evac": [
+                    -7.285,
+                    112.746
+                ],
+                "distance_km": 13.3005,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.321409837457348,
+                    112.75132221602496
+                ],
+                "chosen_evac": [
+                    -7.294,
+                    112.738
+                ],
+                "distance_km": 7.087,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.312238397435456,
+                    112.69006026225414
+                ],
+                "chosen_evac": [
+                    -7.305,
+                    112.722
+                ],
+                "distance_km": 4.4243999999999994,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.191075696160342,
+                    112.81870933137176
+                ],
+                "chosen_evac": [
+                    -7.246,
+                    112.732
+                ],
+                "distance_km": 20.4827,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.22298331661679,
+                    112.70388132432807
+                ],
+                "chosen_evac": [
+                    -7.238,
+                    112.722
+                ],
+                "distance_km": 3.8088,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.208307703085149,
+                    112.7806272102768
+                ],
+                "chosen_evac": [
+                    -7.246,
+                    112.732
+                ],
+                "distance_km": 9.3222,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.152895486145723,
+                    112.656560028666
+                ],
+                "chosen_evac": [
+                    -7.238,
+                    112.722
+                ],
+                "distance_km": 16.4677,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.289930569126667,
+                    112.70114163809603
+                ],
+                "chosen_evac": [
+                    -7.294,
+                    112.729
+                ],
+                "distance_km": 3.611,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.2834926719303485,
+                    112.76782554388235
+                ],
+                "chosen_evac": [
+                    -7.278,
+                    112.744
+                ],
+                "distance_km": 3.1001999999999996,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.156394782969079,
+                    112.75357175014308
+                ],
+                "chosen_evac": [
+                    -7.246,
+                    112.732
+                ],
+                "distance_km": 20.5274,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.212465594459834,
+                    112.84402967705961
+                ],
+                "chosen_evac": [
+                    -7.246,
+                    112.732
+                ],
+                "distance_km": 22.8074,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.243979017751621,
+                    112.67571895675972
+                ],
+                "chosen_evac": [
+                    -7.238,
+                    112.722
+                ],
+                "distance_km": 8.7275,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.196407349614836,
+                    112.69721516258927
+                ],
+                "chosen_evac": [
+                    -7.238,
+                    112.722
+                ],
+                "distance_km": 14.213299999999998,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.339061539166291,
+                    112.72127818103168
+                ],
+                "chosen_evac": [
+                    -7.294,
+                    112.738
+                ],
+                "distance_km": 6.2605,
+                "is_flooded": "False",
+                "is_valid": true
+            },
+            {
+                "user_coord": [
+                    -7.281728523028036,
+                    112.80672596502023
+                ],
+                "chosen_evac": [
+                    -7.278,
+                    112.744
+                ],
+                "distance_km": 8.2049,
+                "is_flooded": "False",
+                "is_valid": true
+            }
+        ]
+    }
+}
